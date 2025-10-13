@@ -17,3 +17,11 @@ p {
   font-size: 20px;
   text-align: justify;
 }
+.construção {
+  display: block;
+  align-self: right;
+  width: 10%;
+  font-family: 'Open Sans';
+  font-size: 15px;
+  text-align: right;
+}
